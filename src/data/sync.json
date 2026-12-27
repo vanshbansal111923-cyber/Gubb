@@ -1,0 +1,185 @@
+{
+  "fps": 60,
+  "voDurationSeconds": 54.34,
+  "durationSeconds": 55.0,
+  "shots": {
+    "s01_hook": 0.0,
+    "s02_min1_charge": 2.7,
+    "s03_thor_down": 6.55,
+    "s04_peter_swing": 10.1,
+    "s05_peter_lift": 13.15,
+    "s06_everyone_freeze": 14.6,
+    "s07_min2_lightning": 17.55,
+    "s08_web_combo": 20.9,
+    "s09_thanos_charge": 25.2,
+    "s10_thanos_pushed": 28.55,
+    "s11_min3_thor_smile": 30.9,
+    "s12_lightning_strike": 35.0,
+    "s13_min4_sword": 39.95,
+    "s14_cap_catch": 44.2,
+    "s15_peter_steve_look": 48.6,
+    "s16_thor_punchline": 50.8
+  },
+  "subtitles": [
+    {
+      "start": 0.0,
+      "end": 1.35,
+      "text": "what if peter parker"
+    },
+    {
+      "start": 1.35,
+      "end": 2.65,
+      "text": "lifted mjolnir?"
+    },
+    {
+      "start": 2.7,
+      "end": 3.55,
+      "text": "minute one."
+    },
+    {
+      "start": 3.55,
+      "end": 5.05,
+      "text": "battle of endgame,"
+    },
+    {
+      "start": 5.05,
+      "end": 6.5,
+      "text": "thanos charges forward."
+    },
+    {
+      "start": 6.55,
+      "end": 8.4,
+      "text": "thor struggles to rise,"
+    },
+    {
+      "start": 8.4,
+      "end": 10.05,
+      "text": "mjolnir lies waiting."
+    },
+    {
+      "start": 10.1,
+      "end": 11.55,
+      "text": "peter swings past it,"
+    },
+    {
+      "start": 11.55,
+      "end": 13.1,
+      "text": "the hammer shakes."
+    },
+    {
+      "start": 13.15,
+      "end": 14.55,
+      "text": "he lifts it up."
+    },
+    {
+      "start": 14.6,
+      "end": 15.8,
+      "text": "everyone freezes."
+    },
+    {
+      "start": 15.8,
+      "end": 17.5,
+      "text": "thor can't believe it."
+    },
+    {
+      "start": 17.55,
+      "end": 18.45,
+      "text": "minute two."
+    },
+    {
+      "start": 18.45,
+      "end": 20.85,
+      "text": "lightning surrounds peter."
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "he has thor's power,"
+    },
+    {
+      "start": 22.9,
+      "end": 25.15,
+      "text": "webs merge with mjolnir."
+    },
+    {
+      "start": 25.2,
+      "end": 26.85,
+      "text": "thanos charges in,"
+    },
+    {
+      "start": 26.85,
+      "end": 28.5,
+      "text": "peter blocks with mjolnir."
+    },
+    {
+      "start": 28.55,
+      "end": 30.85,
+      "text": "thanos is pushed back."
+    },
+    {
+      "start": 30.9,
+      "end": 31.8,
+      "text": "minute three."
+    },
+    {
+      "start": 31.8,
+      "end": 33.1,
+      "text": "thor smiles at him."
+    },
+    {
+      "start": 33.1,
+      "end": 34.95,
+      "text": "stronger than you think, kid."
+    },
+    {
+      "start": 35.0,
+      "end": 37.55,
+      "text": "peter unleashes lightning,"
+    },
+    {
+      "start": 37.55,
+      "end": 39.9,
+      "text": "avengers start to regroup."
+    },
+    {
+      "start": 39.95,
+      "end": 40.9,
+      "text": "minute four."
+    },
+    {
+      "start": 40.9,
+      "end": 44.15,
+      "text": "thanos raises his sword."
+    },
+    {
+      "start": 44.2,
+      "end": 46.3,
+      "text": "cap catches the lightning"
+    },
+    {
+      "start": 46.3,
+      "end": 48.55,
+      "text": "right on his shield."
+    },
+    {
+      "start": 48.6,
+      "end": 49.7,
+      "text": "peter looks at steve."
+    },
+    {
+      "start": 49.7,
+      "end": 50.75,
+      "text": "steve looks at peter."
+    },
+    {
+      "start": 50.8,
+      "end": 52.35,
+      "text": "thor looks at both:"
+    },
+    {
+      "start": 52.35,
+      "end": 54.34,
+      "text": "there are three of us now?"
+    }
+  ]
+}
